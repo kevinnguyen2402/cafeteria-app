@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_margin="5dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="10dp"
+        android:gravity="center_vertical">
+
+        <!-- Hình ảnh món -->
+        <ImageView
+            android:id="@+id/imgCartThumb"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:src="@drawable/bgr_loa"
+            android:scaleType="centerCrop"/>
+
+        <!-- Tên và Giá -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="10dp">
+
+            <TextView
+                android:id="@+id/tvCartName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tên món ăn"
+                android:textStyle="bold"
+                android:textSize="16sp"/>
+
+            <TextView
+                android:id="@+id/tvCartPrice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="20.000 đ"
+                android:textColor="#FF5722"/>
+        </LinearLayout>
+
+        <!-- Số lượng -->
+        <TextView
+            android:id="@+id/tvCartQty"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="x1"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:paddingEnd="15dp"/>
+
+        <!-- Nút xóa (Icon thùng rác hoặc dấu trừ) -->
+        <ImageView
+            android:id="@+id/btnMinusCart"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:src="@android:drawable/ic_menu_delete"
+            app:tint="#F44336" />
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5">
+
+    <!-- 1. HEADER MỚI (Chứa nút Back và Tên Danh Mục) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="#6F4E37"
+        android:gravity="center_vertical"
+        android:padding="10dp">
+
+        <!-- Nút Quay lại -->
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:src="@android:drawable/ic_menu_revert"
+            app:tint="#FFFFFF"
+            android:padding="5dp"
+            xmlns:app="http://schemas.android.com/apk/res-auto"/>
+        <!-- Bạn có thể thay src bằng icon mũi tên của bạn: @drawable/ic_back -->
+
+        <!-- Tên Danh Mục (Sẽ set text trong Java) -->
+        <TextView
+            android:id="@+id/tvTitleCategory"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tên Danh Mục"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginStart="15dp"/>
+    </LinearLayout>
+
+    <!-- 2. Khu vực Admin (Giữ nguyên) -->
+    <LinearLayout
+        android:id="@+id/layoutAdminTools"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:background="#FFFFFF"
+        android:elevation="4dp"
+        android:visibility="gone">
+
+        <Button
+            android:id="@+id/btnAddProduct"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="+ Thêm sản phẩm mới"
+            android:backgroundTint="#4CAF50"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"/>
+    </LinearLayout>
+
+    <!-- 3. Danh sách sản phẩm (Giữ nguyên) -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rcvProductDetail"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="5dp"/>
+</LinearLayout>
